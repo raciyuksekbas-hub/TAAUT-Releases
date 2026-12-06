@@ -1,80 +1,146 @@
-# TAAÜT
+<div align="center">
+  <img src="ui/assets/brand/app-icon.png" alt="TAAÜT uygulama simgesi" width="112" />
 
-**Avukatlar için ücretsiz, yerel-öncelikli vekâlet ücreti, tahsilat ve masraf takibi.**
+  <h1>TAAÜT</h1>
+  <p><strong>Hukukun mali hafızası.</strong></p>
+  <p>Avukatlar ve hukuk büroları için vekâlet ücreti, tahsilat ve müvekkil masraf yönetimi.</p>
 
-TAAÜT; vekâlet ücreti alacaklarını, taksitleri, tahsilatları, ödeme sözlerini, masraf avanslarını ve dosya masraflarını tek yerden izlemenize yardım eden bir masaüstü uygulamasıdır. Tahsilat ve avans alındı belgelerini ve müvekkil hesap ekstresini (PDF ve Excel) üretir.
 
-Kayıtlarınız yalnızca kendi bilgisayarınızda, şifreli olarak tutulur. Uygulama bir sunucuya kayıt göndermez; internete yalnızca yeni sürüm olup olmadığını öğrenmek için bağlanır.
-
-> Bu depo TAAÜT'ün **macOS ve Windows dağıtım paketlerini** barındırır. Kaynak kod bu depoda yayımlanmamaktadır.
-
----
-
-## Güncel sürüm: v1.0.0
-
-| Platform | Paket | İndirme |
-|---|---|---|
-| **macOS 12+ — Apple Silicon (M serisi)** | DMG | [TAAUT_1.0.0_macOS_arm64.dmg](https://github.com/raciyuksekbas-hub/TAAUT-Releases/releases/download/v1.0.0/TAAUT_1.0.0_macOS_arm64.dmg) |
-| **Windows 10 / 11 — x64** | Kurulum | [TAAUT_1.0.0_Windows_x64-setup.exe](https://github.com/raciyuksekbas-hub/TAAUT-Releases/releases/download/v1.0.0/TAAUT_1.0.0_Windows_x64-setup.exe) |
-
-**Sürüm sayfası:** [TAAÜT v1.0.0](https://github.com/raciyuksekbas-hub/TAAUT-Releases/releases/tag/v1.0.0)
-
-### Platform notları
-
-- macOS paketi yalnızca **Apple Silicon** işlemcili Mac'ler içindir. **Developer ID** ile imzalıdır, Hardened Runtime kullanır ve **Apple tarafından notarize edilmiştir**.
-- Windows paketi **64 bit (x64)** sistemler içindir ve dijital olarak imzalanmamıştır. SmartScreen "Windows bilgisayarınızı korudu" uyarısı görülebilir: **Ek bilgi → Yine de çalıştır**.
-- Windows kurulumu yalnızca sizin kullanıcı hesabınıza yapılır; yönetici izni gerekmez.
+  <p><strong>v1.0.0 · macOS (Apple Silicon) · Windows (x64)</strong></p>
+  <p>Ücretsiz · Masaüstü · Yerel öncelikli</p>
+  <p><a href="https://github.com/raciyuksekbas-hub/TAAUT-Releases/releases/latest"><strong>İndirme sayfası</strong></a> &nbsp;·&nbsp; <a href="#kurulum">Kurulum</a> &nbsp;·&nbsp; <a href="#gizlilik-ve-veri-güvenliği">Gizlilik</a> &nbsp;·&nbsp; <a href="#geliştiriciler-için">Teknik belgeler</a></p>
+</div>
 
 ---
+
+## TAAÜT nedir?
+
+TAAÜT, avukatlık pratiğinin mali ihtiyaçları için geliştirilmiş bir masaüstü uygulamasıdır. Vekâlet ücreti alacaklarınızın miktarını ve vadelerini takip edin, tahsilatlarınızı kaydedin, ödeme sözlerinizi yönetin. Müvekkillerinizden aldığınız masraf avanslarının ve onlar adına yaptığınız harcamaların hesabını ayrı ayrı tutun.
+
+Tahsilat ve avans alındı belgelerini PDF olarak oluşturun; gerektiğinde müvekkillerinizle hesap ekstrelerini paylaşın.
+
+**Avukatlar için, bir avukat tarafından geliştirildi.**
+
+## Neler yapabilirsiniz?
+
+| Özellik | Açıklama |
+| :--- | :--- |
+| **Vekâlet ücreti takibi** | Sözleşmesel, ilam ve icra vekâlet ücretlerini ayrı izleyin; taksitleri, kısmi tahsilatları ve kalan alacakları takip edin. |
+| **Ödeme sözleri** | Müvekkilin yeni ödeme sözünü kaydedin; takip tarihi güncellensin, sözleşmedeki asıl vade ve önceki sözler korunsun. |
+| **Müvekkil hesapları** | Her müvekkilin alacak, tahsilat, masraf, avans ve varsa emanet hareketlerini kendi hesabında görün. |
+| **Masraf ve avans yönetimi** | Harç, gider avansı, delil avansı, bilirkişi, keşif, noter, yol ve tevkil gibi masraf kalemlerini kaydedin; kalan avansı ve karşılanmamış masrafları takip edin. |
+| **Tahsilat ve alındı belgeleri** | Büro ve avukat bilgilerinizi kullanarak numaralı PDF tahsilat belgeleri ve avans alındı belgeleri düzenleyin. |
+| **Hesap ekstresi ve raporlar** | Müvekkil hesaplarını tarih, dosya ve işlem türüne göre inceleyin; ekstreleri PDF ve Excel biçiminde dışa aktarın. |
+| **Gündelik takip** | Yaklaşan vadeleri, gecikmiş ödemeleri ve ödeme beklentilerini Bugün ekranından izleyin. |
+| **Yedekleme** | Şifreli yedekler alın ve gerektiğinde çalışma alanınızı geri yükleyin. |
+
+Tahsilat belgeleri banka dekontu veya düzenlenmesi gereken e-SMM ve diğer zorunlu mali belgelerin yerine geçmez.
+
+## Bir bakışta müvekkil hesabı
+
+Bir müvekkille 100.000 TL vekâlet ücreti üzerinden anlaştığınızı, 60.000 TL tahsil ettiğinizi ve masraflar için ayrıca 10.000 TL avans aldığınızı düşünün.
+
+| Vekâlet ücreti hesabı | Tutar | Masraf ve avans hesabı | Tutar |
+| :--- | ---: | :--- | ---: |
+| Anlaşılan ücret | 100.000 TL | Alınan avans | 10.000 TL |
+| Tahsil edilen | 60.000 TL | Yol masrafı | 3.000 TL |
+| | | Tevkil masrafı | 1.000 TL |
+| | | Mahkeme gider avansı olarak harcanan | 6.000 TL |
+| **Kalan alacak** | **40.000 TL** | **Kalan avans** | **0 TL** |
+
+TAAÜT, avukatın ücret alacağı ile müvekkile ait paraları birbirine karıştırmadan takip eder. Farklı nitelikteki tutarlar kendiliğinden mahsup edilmez.
+
+## Gizlilik ve veri güvenliği
+
+Avukatlık mesleğinde mali kayıtlar aynı zamanda meslek sırrı içerebilir. TAAÜT bu hassasiyet gözetilerek yerel öncelikli (local-first) bir mimariyle geliştirilmektedir.
+
+- Mali kayıtlar ve müvekkil bilgileri cihazdaki şifreli SQLCipher veritabanında tutulur.
+- Uygulamayı kullanmak için bulut hesabı veya sürekli internet bağlantısı gerekmez.
+- Parola, kurtarma anahtarı, oturum kilidi ve şifreli yedekleme mekanizmaları bulunur.
+- Mali işlemler izlenebilir kayıtlar ve veri bütünlüğü denetimleriyle korunur.
+- İsteğe bağlı sürüm denetimi GitHub'daki sürüm bilgisini sorgular; müvekkil ve mali kayıtları isteğe eklemez. Bu denetim ayarlardan kapatılabilir. Güncellemeler otomatik kurulmaz.
+
+Yedeklerinizi güvenli bir konumda saklamayı ve kurtarma anahtarınızı korumayı unutmayın.
 
 ## Kurulum
 
-- **macOS:** DMG'yi açın, **TAAÜT**'ü **Applications** klasörüne sürükleyin ve Uygulamalar'dan açın.
-- **Windows:** Kurulum dosyasını çalıştırın, TAAÜT'ü Başlat menüsünden açın.
+Kurulum paketleri için ayrı dağıtım deposu kullanılır: [TAAUT-Releases](https://github.com/raciyuksekbas-hub/TAAUT-Releases/releases).
 
-İlk açılışta büro adını, parolanızı ve kurtarma anahtarınızı belirlersiniz. Kurtarma anahtarını yazdırın veya güvenli bir yere kaydedin. Ardından **Ayarlar → Yedekler** bölümünden harici bir yedek klasörü seçin; yedekler şifrelidir.
+| Platform | Destek | Kurulum rehberi |
+| :--- | :--- | :--- |
+| **macOS** | macOS 12+, Apple Silicon (M serisi) | [macOS kurulum ve güncelleme](docs/kurulum-macos.md) |
+| **Windows** | Windows 10 (1803+) / Windows 11, x64 | [Windows kurulum ve güncelleme](docs/kurulum-windows.md) |
 
-## Güncellemeler
+macOS paketi Developer ID ile imzalanmış ve Apple tarafından notarize edilmiş olarak belgelenmiştir. Intel Mac için ayrı paket bulunmamaktadır. Windows paketinde henüz kod imzası bulunmadığından SmartScreen uyarısı görülebilir; kurulum rehberindeki SHA-256 doğrulama adımlarını kullanın. WebView2 bulunmayan Windows sistemlerinde ilk kurulum internet bağlantısı gerektirebilir.
 
-TAAÜT açıkken günde bir kez bu depodaki son sürümü denetler. Yeni sürüm varsa uygulama içinde **"Yeni sürüm var"** penceresi çıkar. Güncelleme kendiliğinden yapılmaz: yeni paketi bu sayfadan indirip kurarsınız.
+## Geliştiriciler için
 
-1. Kurmadan önce uygulamadan çıkın: menü çubuğundaki (Windows'ta sistem tepsisindeki) TAAÜT simgesi → **Uygulamadan çık**.
-2. Yeni sürümü kurun (macOS: Applications'taki TAAÜT'ün üzerine sürükleyin, "Değiştir").
-3. Kayıtlarınız yerinde kalır. Veri yapısı değiştiyse uygulama ilk kilit açılışında önce doğrulanmış bir yedek alır, sonra veriyi taşır.
+<details>
+<summary><strong>Teknik mimari ve depo yapısı</strong></summary>
 
-**Windows:** Kurulum eski sürümü kaldırmayı önerirse kaldırma penceresindeki **"uygulama verilerini sil"** seçeneğini **işaretlemeyin**. Bu seçenek şifreli veritabanınızı ve otomatik yedeklerinizi siler.
+<br />
 
----
+TAAÜT; Tauri 2, Rust, React ve TypeScript üzerinde geliştirilmiştir. Finansal iş kuralları arayüzden bağımsız Rust katmanlarında uygulanır. Parasal işlemler, nakit esaslı defter ve ayrı alacak takibi üzerinden yönetilir.
 
-## Paket doğrulama
+| Klasör | İçerik |
+| :--- | :--- |
+| `crates/tahsil-domain` | Saf iş kuralları: para, tarih, defter şablonları, denetim zinciri, yedek saklama, parola politikası |
+| `crates/tahsil-crypto` | Argon2id, XChaCha20-Poly1305, anahtar kasası, kurtarma anahtarı ve şifreli yedek kapsayıcısı |
+| `crates/tahsil-store` | SQLCipher, veri göçleri, defter ve denetim depoları, bütünlük denetimi |
+| `crates/tahsil-app` | Oturum ve kilit, IPC sözleşmesi (`dispatch` / `query`), işlem birimi, yedekleme |
+| `crates/tahsil-testkit` | Test altyapısı ve uçtan uca doğrulama |
+| `crates/tahsil-licensing` | Lisans hakları katmanı (1.0: sınırsız) |
+| `crates/tahsil-docs` | Belge ve ekstre üretimi |
+| `src-tauri` | Tauri 2 masaüstü kabuğu |
+| `ui` | React ve TypeScript arayüzü |
 
-v1.0.0 dağıtım paketleri şu kaynak sürümünden üretilmiştir:
+Uygulama adı TAAÜT olmakla birlikte mevcut teknik paket kimliği (`tr.yuksekbas.tahsil`), veri dizinleri ve eski iç adlar uyumluluk amacıyla korunmaktadır.
 
-```text
-Source build commit: 20bd2161fd5f6370baf2ad0ad4c4b8d43ecc3d81
+</details>
+
+<details>
+<summary><strong>Yerel geliştirme ve test</strong></summary>
+
+<br />
+
+Gerekenler: macOS için Xcode komut satırı araçları, Rust 1.90+ (CI: 1.97.1), Node 22+. Windows derleme ve dağıtım ayrıntıları için [Windows rehberine](docs/kurulum-windows.md) bakın.
+
+```bash
+npm install
+npx tauri dev
 ```
 
-SHA-256 değerleri:
+Test ve statik denetimler:
 
-```text
-06a55a626b3d9a898dd98b5fbd3612832956da661d2937af4c9bc2137ece8a61  TAAUT_1.0.0_macOS_arm64.dmg
-89335bfe5d1b490728d8f71ea50cf5c4e977d030c4223cf3fdbe7a71a38262c1  TAAUT_1.0.0_Windows_x64-setup.exe
+```bash
+cargo test
+cargo clippy --all-targets -- -D warnings
+npm run typecheck && npm run lint && npm test
 ```
 
-Aynı değerler sürümdeki [`SHA256SUMS.txt`](https://github.com/raciyuksekbas-hub/TAAUT-Releases/releases/download/v1.0.0/SHA256SUMS.txt) dosyasında da yer alır.
+- `cargo test -p tahsil-app`, IPC tiplerini `ui/src/ipc/generated/` altında yeniden üretir; bu dosyalar elle düzenlenmez.
+- Platform özetinin altın değerini bilinçli olarak güncellemek için: `TAHSIL_UPDATE_GOLDEN=1 cargo test -p tahsil-testkit --test platform_digest`.
+- `npm run dev` tarayıcı önizlemesini başlatır. Önizleme gerçek kullanıcı verilerini kullanmaz.
+- `TAHSIL_DEV_DATA_DIR` geliştirme derlemesinin veri klasörünü belirler.
+
+Gerçek müvekkil verisi depoya, test sabitlerine veya günlüklere girmez.
+
+</details>
+
+### Teknik belgeler
+
+| Belge | İçerik |
+| :--- | :--- |
+| [Mimari ve kararlar](docs/README.md) | Geliştirme stratejisi ve mimari belgelerin dizini |
+| [Mali mimari revizyonu](docs/fazlar/mali-mimari-revizyonu.md) | Alacaklar, avanslar, mali işlemler, belgeler ve ödeme sözleri |
+| [Arayüz revizyonu](docs/fazlar/gui-revizyonu.md) | Kullanıcı akışları ve arayüz sadeleştirmesi |
+| [Marka ve açılış ekranı](docs/fazlar/marka-ve-acilis.md) | TAAÜT görsel kimliği ve splash ekranı |
+| [Sürüm yayımlama](docs/surum-yayini.md) | Derleme, test, paketleme ve dağıtım |
 
 ---
 
-## Gizlilik
-
-- Kayıtlar yalnızca bilgisayarınızda, şifreli veritabanında tutulur; yedekler de şifrelidir.
-- Uygulama internete yalnızca sürüm denetimi için bağlanır: günde bir kez `api.github.com` üzerinden bu deponun son sürüm numarasını okur. Bu istekte kayıtlarınızdan hiçbir bilgi bulunmaz; GitHub yalnızca isteğin geldiği internet adresini görür. Denetim **Ayarlar → Hakkında** bölümünden kapatılabilir.
-- Yapay zekâ servisi kullanılmaz.
-
-## Yasal uyarı
-
-TAAÜT'ün ürettiği tahsilat ve avans belgeleri resmî niteliği haiz değildir; serbest meslek makbuzu (e-SMM), fatura veya irsaliye yerine geçmez. Islak imza ile imzalandığı takdirde, özel hukuk hükümlerine göre basit makbuz hükmünde olabileceği değerlendirilebilir. İhtilaf hâlinde resmî kayıtlara itibar edilir.
-
----
-
-Copyright © 2026 Raci Çetin Yüksekbaş. Tüm hakları saklıdır. Ücretsiz kullanılabilir; değiştirilemez, satılamaz ve izinsiz yeniden yayımlanamaz.
+<div align="center">
+  <strong>TAAÜT</strong><br />
+  Hukukun mali hafızası.<br /><br />
+  <sub>Yüksekbaş LegalTech · Av. Raci Çetin Yüksekbaş · © 2026</sub>
+</div>

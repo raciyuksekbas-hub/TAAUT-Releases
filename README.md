@@ -6,7 +6,7 @@
   <p>Avukatlar ve hukuk büroları için vekâlet ücreti, tahsilat ve müvekkil masraf yönetimi.</p>
 
 
-  <p><strong>v1.0.0 · macOS (Apple Silicon) · Windows (x64)</strong></p>
+  <p><strong>v1.2.0 · macOS (Apple Silicon) · Windows (x64)</strong></p>
   <p>Ücretsiz · Masaüstü · Yerel öncelikli</p>
   <p><a href="https://github.com/raciyuksekbas-hub/TAAUT-Releases/releases/latest"><strong>İndirme sayfası</strong></a> &nbsp;·&nbsp; <a href="#kurulum">Kurulum</a> &nbsp;·&nbsp; <a href="#gizlilik-ve-veri-güvenliği">Gizlilik</a> &nbsp;·&nbsp; <a href="#geliştiriciler-için">Teknik belgeler</a></p>
 </div>

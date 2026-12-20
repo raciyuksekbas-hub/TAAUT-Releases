@@ -8,7 +8,7 @@
 
   <p><strong>v1.2.0 · macOS (Apple Silicon) · Windows (x64)</strong></p>
   <p>Ücretsiz · Masaüstü · Yerel öncelikli</p>
-  <p><a href="https://github.com/raciyuksekbas-hub/TAAUT-Releases/releases/latest"><strong>İndirme sayfası</strong></a> &nbsp;·&nbsp; <a href="#kurulum">Kurulum</a> &nbsp;·&nbsp; <a href="#gizlilik-ve-veri-güvenliği">Gizlilik</a> &nbsp;·&nbsp; <a href="#geliştiriciler-için">Teknik belgeler</a></p>
+  <p><a href="https://github.com/raciyuksekbas-hub/TAAUT-Releases/releases/latest"><strong>İndirme sayfası</strong></a> &nbsp;·&nbsp; <a href="#kurulum">Kurulum</a> &nbsp;·&nbsp; <a href="#gizlilik-ve-veri-güvenliği">Gizlilik</a> &nbsp;·&nbsp; <a href="#geliştiriciler-için">Geliştiriciler için</a></p>
 </div>
 
 ---
@@ -126,16 +126,6 @@ npm run typecheck && npm run lint && npm test
 Gerçek müvekkil verisi depoya, test sabitlerine veya günlüklere girmez.
 
 </details>
-
-### Teknik belgeler
-
-| Belge | İçerik |
-| :--- | :--- |
-| [Mimari ve kararlar](docs/README.md) | Geliştirme stratejisi ve mimari belgelerin dizini |
-| [Mali mimari revizyonu](docs/fazlar/mali-mimari-revizyonu.md) | Alacaklar, avanslar, mali işlemler, belgeler ve ödeme sözleri |
-| [Arayüz revizyonu](docs/fazlar/gui-revizyonu.md) | Kullanıcı akışları ve arayüz sadeleştirmesi |
-| [Marka ve açılış ekranı](docs/fazlar/marka-ve-acilis.md) | TAAÜT görsel kimliği ve splash ekranı |
-| [Sürüm yayımlama](docs/surum-yayini.md) | Derleme, test, paketleme ve dağıtım |
 
 ---
 
